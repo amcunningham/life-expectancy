@@ -1,0 +1,14 @@
+# Working files from data extraction (excluded from repo)
+*.xlsx
+*.json
+!package.json
+ons_lifetables*.xlsx
+hle_imd_eng.xlsx
+annualdeaths2024.xlsx
+fingertips_*.json
+all_data*.json
+asmr_*.json
+le_by_imd.json
+leading_causes_*.json
+.DS_Store
+node_modules/
